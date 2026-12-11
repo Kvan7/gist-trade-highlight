@@ -2,7 +2,7 @@
 /* ==UserStyle==
 @name           Raw Tag Based
 @namespace      github.com/openstyles/stylus
-@version        1.0.13
+@version        1.0.14
 @description    In game tag based highlighting with no filtering
 @author         Kvan7
 @updateURL      https://github.com/Kvan7/gist-trade-highlight/raw/refs/heads/main/tagOnly.user.css
@@ -34,6 +34,7 @@
 @var color curse "curse" #6c44ff
 @var color elemental "elemental" #ffffff
 @var color resistance "resistance" #ffffff
+@var color all_elemental "all_elemental" #ffffff
 
 ==/UserStyle== */
 
@@ -52,6 +53,12 @@
 #trade .results.compact .ultimatumMods {
     display: none
 }
+
+#trade .results.compact .item-mod--fractured,
+#trade .results.compact .item-mod--mutated, {
+    font-weight: bold;
+}
+
 
 /* maximum res stats (custom tag) */
 #trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1301765461"], 
@@ -1265,6 +1272,34 @@ color: cold;
 #trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2022332470"]{
 /* All fire tagged stats */
 color: fire;
+}
+/* All stats with fire cold & lightning tagged */
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3388405805"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_548070846"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2604619892"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1062710370"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3141070085"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_387439868"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2074866941"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2074866941"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3621874554"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2901986750"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2593651571"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_242161915"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1978899297"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3850614073"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1283490138"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_4240116297"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_895564377"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1400313697"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3368921525"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1423639565"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3998863698"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1984618452"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2508044078"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2150661403"]{
+/* All stats with fire cold & lightning tagged */
+color: all_elemental;
 }
 /* All chaos tagged stats */
 #trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_67169579"], 
