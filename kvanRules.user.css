@@ -2,13 +2,15 @@
 /* ==UserStyle==
 @name           Kvan7's CSS
 @namespace      github.com/openstyles/stylus
-@version        1.0.14
+@version        1.0.15
 @description    Rules based on in game tags, but with some custom rules that I like
 @author         Kvan7
 @updateURL      https://github.com/Kvan7/gist-trade-highlight/raw/refs/heads/main/kvanRules.user.css
 @preprocessor   stylus
 
 @var checkbox hideBonded "Hide Bonded" 1
+@var checkbox underlineRes "Underline Res" 1
+@var checkbox italicAllRes "All Ele Res Italic" 1
 @var color life "life" #d14e4e
 @var color mana "mana" #00d0dd
 @var color speed "speed" #00ffc0
@@ -85,6 +87,7 @@
 
 c(a) {s(replace(",", "\,", a))}
 
+if italicAllRes {
 /* maximum res stats (custom tag) */
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_1301765461"], 
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_3676141501"], 
@@ -93,6 +96,8 @@ c(a) {s(replace(",", "\,", a))}
 /* maximum res stats (custom tag) */
 text-decoration: underline wavy blue;
 }
+}
+if underlineRes {
 /* All resistance tagged stats */
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_3128852541"], 
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_2923486259"], 
@@ -131,7 +136,8 @@ text-decoration: underline wavy blue;
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_1776968075"], 
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_798767971"]{
 /* All resistance tagged stats */
-color: resistance; text-decoration: underline;
+color: resistance; text-decoration: underline dotted;
+}
 }
 /* All elemental tagged stats */
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_1515531208"], 
