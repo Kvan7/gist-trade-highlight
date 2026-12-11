@@ -6,6 +6,7 @@ Adds different highlighting to mods on the trade 2 site
 
 - [User style for trade 2](#user-style-for-trade-2)
   - [Install](#install)
+  - [Customizability](#customizability)
   - [Styles](#styles)
     - [Raw Tag Based](#raw-tag-based)
     - [Raw Tag Based, compact only](#raw-tag-based-compact-only)
@@ -13,14 +14,23 @@ Adds different highlighting to mods on the trade 2 site
 
 ## Install
 
-Given you have [stylus](https://github.com/openstyles/stylus) or some other userstyle manager (or if you do it manually),
+This is intended to be used with the [Stylus](https://github.com/openstyles/stylus)([Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/styl-us/), [Chrome Extension](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)). Simply scroll down to the style you like and click the "install with Stylus" button
+
+Or they can be installed manually via:
 
 1. Find which style you want to install
 2. Click to go to that file
 3. Click "Raw" in the top right
   a. This should open in with your userstyle manager, just hit save there
+  b. Or save to file and load where your browser accepts user styles
 
-or use the install links below
+## Customizability
+
+All styles can be edited via stylus as they all have configurable colors. Many of the "opinion" options in my custom one are also disablable. To edit colors or disable certain things, just click the Stylus extension and click configure for whichever filter
+
+![configure button](./img/configureButton.png)
+
+![configure menu](./img/configureMenu.png)
 
 ## Styles
 
@@ -47,6 +57,8 @@ Same as above, but doesn't change the "default" view, only the compact one(which
 
 This one is one that I use so have customized it a bit more, like highlighting fractured mods better, and fully hiding bonded mods.
 Also will be most actively updated since I use it.
+
+![sample](./img/kvanSample.png)
 
 NOTE: ***Hides "Bonded: *" rune modifiers***
 
