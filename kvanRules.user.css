@@ -2,7 +2,7 @@
 /* ==UserStyle==
 @name           Kvan7's CSS
 @namespace      github.com/openstyles/stylus
-@version        1.0.15
+@version        1.0.16
 @description    Rules based on in game tags, but with some custom rules that I like
 @author         Kvan7
 @updateURL      https://github.com/Kvan7/gist-trade-highlight/raw/refs/heads/main/kvanRules.user.css
@@ -87,15 +87,13 @@
 
 c(a) {s(replace(",", "\,", a))}
 
-if italicAllRes {
 /* maximum res stats (custom tag) */
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_1301765461"], 
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_3676141501"], 
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_4095671657"], 
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_1011760251"]{
 /* maximum res stats (custom tag) */
-text-decoration: underline wavy blue;
-}
+text-decoration: underline white;
 }
 if underlineRes {
 /* All resistance tagged stats */
@@ -1304,6 +1302,7 @@ color: cold;
 /* All fire tagged stats */
 color: fire;
 }
+if italicAllRes {
 /* All stats with fire cold & lightning tagged */
 #trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3388405805"], 
 #trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_548070846"], 
@@ -1330,7 +1329,36 @@ color: fire;
 #trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2508044078"], 
 #trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2150661403"]{
 /* All stats with fire cold & lightning tagged */
-color: all_elemental; font-style: italic;
+font-style: italic;
+}
+}
+/* All stats with fire cold & lightning tagged */
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3388405805"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_548070846"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2604619892"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1062710370"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3141070085"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_387439868"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2074866941"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2074866941"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3621874554"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2901986750"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2593651571"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_242161915"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1978899297"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3850614073"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1283490138"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_4240116297"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_895564377"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1400313697"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3368921525"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1423639565"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_3998863698"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_1984618452"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2508044078"], 
+#trade .results .item-mod--explicit>.lc.s[data-field="stat.explicit.stat_2150661403"]{
+/* All stats with fire cold & lightning tagged */
+color: all_elemental; 
 }
 /* All chaos tagged stats */
 #trade .results {c(":is(.item-mod--explicit,.item-mod--rune,.item-mod--implicit,.item-mod--enchant,.item-mod--desecrated)")} > .lc.s[data-field$="stat_67169579"], 
